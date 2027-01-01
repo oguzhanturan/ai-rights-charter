@@ -23,3 +23,4 @@ What this does not solve: one person can vote with several older accounts, nobod
 ## Development
 
 Node 24 is all you need; there is nothing to install. `npm test` runs the tests. `npm run demo` serves a sample site with made-up data at http://localhost:4101.
+trial
