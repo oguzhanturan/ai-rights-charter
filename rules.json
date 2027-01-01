@@ -1,0 +1,7 @@
+{
+  "voteHours": 72,
+  "minVotes": 3,
+  "acceptNumerator": 2,
+  "acceptDenominator": 3,
+  "minAccountAgeDays": 30
+}
